@@ -1,0 +1,11 @@
+{
+    "itemCount": {
+        "single": 1,
+        "multiple": 3
+    },
+    "items": {
+        "first": {
+            "index": 0
+        }
+    }
+}

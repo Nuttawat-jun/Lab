@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+
+# Playwright outputs
+playwright-report/
+test-results/
+blob-report/
+.auth/
+
+# Env (never commit real secrets)
+configs/.env.*
+!configs/.env.defaults
+!configs/.env.example
+
+# Logs
+*.log

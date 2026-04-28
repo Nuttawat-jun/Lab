@@ -1,0 +1,20 @@
+{
+    "title": "Overview",
+    "itemCounts": {
+        "single": 1,
+        "multiple": 3,
+        "empty": 0
+    },
+    "itemTotal": {
+        "single": "Item total: $29.99",
+        "multiple": "Item total: $79.97"
+    },
+    "tax": {
+        "single": "Tax: $2.40",
+        "multiple": "Tax: $6.40"
+    },
+    "total": {
+        "single": "Total: $32.39",
+        "multiple": "Total: $86.37"
+    }
+}
